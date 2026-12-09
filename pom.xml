@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.9</version>
+		<version>4.0.10</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>ai.armada</groupId>
@@ -29,9 +29,10 @@
 	<properties>
 		<java.version>17</java.version>
 		<okhttp3.version>4.12.0</okhttp3.version>
-		<!-- Spring Boot 4.0.9 manages Spring Framework 7.0.10, Tomcat 11.0.27, Netty 4.2.19, Jackson 3.1.7, Logback 1.5.38.
+		<!-- Spring Boot 4.0.10 manages Spring Framework 7.0.11, Tomcat 11.0.27, Netty 4.2.20, Jackson 3.1.8, Logback 1.5.38.
 		     Framework 7.0.9+ fixes CVE-2026-47890, CVE-2026-47884, CVE-2026-47892 (no open-source 6.2.x fix exists);
-		     Tomcat 11.0.25+ fixes CVE-2026-65905, CVE-2026-65637, CVE-2026-65182, CVE-2026-68525. -->
+		     Tomcat 11.0.25+ fixes CVE-2026-65905, CVE-2026-65637, CVE-2026-65182, CVE-2026-68525;
+		     Jackson 3.1.8 fixes CVE-2026-110879. -->
 	</properties>
 
 	<dependencies>
