@@ -162,4 +162,20 @@
 		</plugins>
 	</build>
 
+	<dependencyManagement>
+		<dependencies>
+        <!-- BEGIN remediation-service managed dependencies -->
+        <dependency>
+            <groupId>org.apache.tomcat.embed</groupId>
+            <artifactId>tomcat-embed-core</artifactId>
+            <version>11.0.29</version>
+        </dependency>
+        <dependency>
+            <groupId>tools.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>3.1.8</version>
+        </dependency>
+        <!-- END remediation-service managed dependencies -->
+		</dependencies>
+	</dependencyManagement>
 </project>
